@@ -24,10 +24,11 @@ tabs.forEach((tab, index) => {
   });
 });
 function selectLinkedSection() {
-  const linkedTab = ['#prelab2', '#prelab3'].includes(location.hash) ? 'tab-prelab' : location.hash === '#lab1' ? 'tab-reports' : 'tab-instructions';
+  const linkedTab = ['#prelab2', '#prelab3'].includes(location.hash) ? 'tab-prelab' : ['#lab1', '#lab2'].includes(location.hash) ? 'tab-reports' : 'tab-instructions';
   selectTab(document.getElementById(linkedTab));
 }
 window.addEventListener('hashchange', selectLinkedSection);
 selectLinkedSection();
+
 
 
